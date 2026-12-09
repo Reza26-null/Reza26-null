@@ -1,4 +1,4 @@
-<img width="480" height="360" alt="SpotifyJammingGIFbySpongeBobSquarePants" src="https://github.com/user-attachments/assets/fc815864-03d9-4be2-87fe-0b15342b54a9" /><div align="center">
+
   <h1>Hi, i'm Reza 👋</h1>
   <h3><a href="https://github.com/YOUR_USERNAME/YOUR_PROJECT">Currently building PersOS</a></h3>
   
