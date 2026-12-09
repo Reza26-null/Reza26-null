@@ -69,10 +69,6 @@
       <td align="center" width="80">
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="48" height="48" alt="MongoDB" title="MongoDB" />
       </td>
-      <!-- Linux -->
-      <td align="center" width="80">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="48" height="48" alt="Linux" title="Linux" />
-      </td>
     </tr>
   </table>
 </div>
@@ -95,6 +91,10 @@
       <!-- GitHub -->
       <td align="center" width="80">
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="48" height="48" alt="GitHub" title="GitHub" />
+      </td>
+      <!-- Linux -->
+      <td align="center" width="80">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="48" height="48" alt="Linux" title="Linux" />
       </td>
     </tr>
   </table>
