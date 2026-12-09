@@ -49,7 +49,7 @@
 <h3>🛠 Languages & tools</h3>
 
 <div align="center">
-  <p style="font-size: 11px; letter-spacing: 1px; color: #8b949e;">THE LANGUAGES</p>
+  <p style="font-size: 11px; letter-spacing: 1px; color: #8b949e;">THE LANGUAGES AND DATABASES</p>
   
   <table>
     <tr>
