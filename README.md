@@ -1,11 +1,11 @@
 
   <h1>Hi, i'm Reza 👋</h1>
-  <h3><a href="https://github.com/YOUR_USERNAME/YOUR_PROJECT">Currently building PersOS</a></h3>
+  <h3><a href="https://github.com/PersOS-Projects/PersOS">Currently building PersOS</a></h3>
   
   <p><b>I LOVE LINUX</b></p>
 
   <p>
-    <a href="https://t.me/YOUR_TELEGRAM">
+    <a href="https://t.me/ProjectSadRC7">
       <img src="https://img.shields.io/badge/TELEGRAM-333333?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" />
     </a>
     <a href="#">
