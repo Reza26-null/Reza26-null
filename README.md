@@ -1,6 +1,6 @@
 
   <h1>Hi, i'm Reza 👋</h1>
-  <h3><a href="https://github.com/PersOS-Projects/PersOS">Currently building PersOS</a></h3>
+  <h3><a href="https://github.com/PersOS-Projects/Pers-OS">Currently building PersOS</a></h3>
   
   <p><b>I LOVE LINUX</b></p>
 
